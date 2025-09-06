@@ -1,0 +1,2 @@
+koon = 'koon'
+print(koon)
